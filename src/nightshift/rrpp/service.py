@@ -287,7 +287,10 @@ class RRPPService:
                     qr_code=qr_code,
                     status=GuestAccessStatus.VALID_IN_WINDOW,
                     icon="check_circle",
-                    message=f"Acceso valido ({matched_window.label}): {matched_window.condition_description}.",
+                    message=(
+                        f"Acceso valido ({matched_window.label}): "
+                        f"{matched_window.condition_description}."
+                    ),
                     applied_price=matched_window.price,
                     admitted=True,
                 )
