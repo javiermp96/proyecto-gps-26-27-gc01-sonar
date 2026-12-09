@@ -264,7 +264,10 @@ class RRPPService:
                             qr_code=qr_code,
                             status=GuestAccessStatus.UNCONFIRMED_CONFIG,
                             icon="help",
-                            message="Instante limite exacto sin regla inclusiva/exclusiva aprobada.",
+                            message=(
+                                "Instante limite exacto sin regla "
+                                "inclusiva/exclusiva aprobada."
+                            ),
                             applied_price=None,
                             admitted=False,
                         )
